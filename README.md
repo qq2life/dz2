@@ -77,4 +77,6 @@ drop_table users
 
 ## Asciinema
 
-Сюда добавьте ссылку на запись asciinema с демонстрацией работы.
+## 🎥 Демонстрация работы проекта
+
+[![asciicast](https://asciinema.org/a/YGCaPiPKX9WpR1I0R81CECUoX.svg)](https://asciinema.org/a/YGCaPiPKX9WpR1I0R81CECUoX)

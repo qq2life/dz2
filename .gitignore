@@ -1,0 +1,22 @@
+# Виртуальные окружения
+.venv/
+venv/
+
+# Кэш и временные файлы
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Сборки
+dist/
+build/
+
+# Метаданные и данные БД
+db_meta.json
+data/
+
+# IDE
+.idea/
+.vscode/
